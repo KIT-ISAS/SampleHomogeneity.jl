@@ -1,0 +1,47 @@
+# SampleHomogeneity.jl
+
+## Environment Setup
+
+From this folder, activate and instantiate the project environment:
+
+```julia
+using Pkg
+Pkg.activate(".")
+Pkg.instantiate()
+Pkg.precompile()
+```
+
+## Quick Verification
+
+Run a short check to ensure the module and dependencies load:
+
+```julia
+using Pkg
+Pkg.activate(".")
+include("SampleHomogeneity.jl")
+using .SampleHomogeneity
+println("SampleHomogeneity loaded successfully")
+```
+
+## Run Tests
+
+Run all tests through the test entrypoint file:
+
+```julia
+using Pkg
+Pkg.activate(".")
+include("test/runtests.jl")
+```
+
+You can also run the grid measure script directly:
+
+```bash
+julia --project=. test/grid_measures.jl
+```
+
+If this repository is later converted into a full Julia package (with name and uuid in Project.toml), you can switch to Pkg.test().
+
+## Notes
+
+- `Project.toml` defines the direct dependencies.
+- `Manifest.toml` pins exact package versions for reproducibility.

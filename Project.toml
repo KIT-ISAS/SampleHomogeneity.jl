@@ -1,0 +1,12 @@
+[deps]
+AlphaShapes = "23a43136-1936-4ec7-b2ed-3a5dbec7203f"
+DelaunayTriangulation = "927a84f5-c5f4-47a5-9785-b46e178433df"
+Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
+GeometryBasics = "5c1252a2-5f33-56bf-86c9-59e7332b4326"
+Integrals = "de52edbc-65ea-441a-8357-d3a637375a31"
+IntegralsCubature = "c31f79ba-6e32-46d4-a52f-182a8ac42a54"
+IterTools = "c8e1da08-722c-5040-9ed9-7db0dc04731e"
+MiniQhull = "978d7f02-9e05-4691-894f-ae31a51d76ca"
+SpecialFunctions = "276daf66-3868-5448-9aa4-cd146d93841b"
+TetGen = "c5d3f3f7-f850-59f6-8a2e-ffc6dc1317ea"
+ThreadPools = "b189fb0b-2eb5-4ed4-bc0c-d34c51242431"
