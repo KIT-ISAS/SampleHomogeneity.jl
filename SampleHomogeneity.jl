@@ -34,6 +34,9 @@ struct Periodic_Hinrichs         <: WCE end
 
 "Periodic Dispersion of Point Set in [0,1]^dimension"
 function dispersion(X::Matrix{Float64}; return_csphere::Bool=false) 
+    # Reference: Daniel Frisch, Transformable Deterministic Sampling (KIT, 2025)
+    # https://publikationen.bibliothek.kit.edu/1000179985
+    # Sections: 5.1.2 (Dispersion), 8.1 (Dispersion, Uniform Periodic)
     # Periodic Dispersion Measure for uniform densities 
     # on domain [0,1]^dim, periodically continued / Torus connectivity 
     # Examples:
@@ -76,6 +79,9 @@ end
 "Dispersion of Non-Uniform Point Set in ℝ^dimension.
 Uses multiple threads (if available) for numerical integration."
 function dispersion(X::Matrix{Float64}, densfun::Function; return_csphere::Bool=false, kwargs...) 
+    # Reference: Daniel Frisch, Transformable Deterministic Sampling (KIT, 2025)
+    # https://publikationen.bibliothek.kit.edu/1000179985
+    # Sections: 6.3 (Dispersion for Non-Uniform Densities), 8.2 (Dispersion, Non-Uniform)
     # Dispersion Measure for non-uniform densities 
     # on domain ℝ^dim 
     # TODO not all spheres outside the convex hull are considered
